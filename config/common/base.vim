@@ -1,4 +1,17 @@
 " vim: set noet ci pi sts=0 sw=4 ts=4 :
+"" Windows settings
+if has('win32') || has('win64')
+	set runtimepath^=~/.vim
+	set runtimepath+=~/.vim/after
+	set t_TI=
+	set t_TE=
+	" Дополнительно, если используете tmux/kitty:
+	if &term =~ 'tmux\|xterm\|kitty'
+		let &t_TI = ""
+		let &t_TE = ""
+	endif
+endif
+
 """  FISRT OF ALL
 " Кодировка по умолчанию
 scriptencoding utf-8
