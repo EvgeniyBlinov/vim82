@@ -5,7 +5,10 @@
 "*****************************************************************************
 "" Vim-Plug core
 "*****************************************************************************
-let vimplug_exists=expand('~/.vim/autoload/plug.vim')
+"" Common settings vimfiles for Windows (gVim, MSYS2 Vim)
+let s:vim_dir = (has('win32') || has('win64') || isdirectory(expand('~/vimfiles'))) ? expand('~/vimfiles') : expand('~/.vim')
+let vimplug_exists = s:vim_dir . '/autoload/plug.vim'
+
 if has('win32')&&!has('win64')
 	let curl_exists=expand('C:\Windows\Sysnative\curl.exe')
 else
