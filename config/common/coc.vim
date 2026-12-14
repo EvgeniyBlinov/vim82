@@ -1,3 +1,4 @@
+if has_key(g:plugs, 'coc.nvim')
 ":CocList services
 ":CocList extensions
 
@@ -194,3 +195,4 @@ nnoremap <silent><nowait> <space>k  :<C-u>CocPrev<CR>
 " Resume latest coc list.
 nnoremap <silent><nowait> <space>p  :<C-u>CocListResume<CR>
 "endif
+endif

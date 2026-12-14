@@ -93,6 +93,12 @@ call plug#begin(expand('~/.vim/plugged'))
 
 	Plug 'vimwiki/vimwiki'
 
+	"" Snippets
+	Plug 'SirVer/ultisnips'
+
+	"snipMate & UltiSnip Snippets
+	Plug 'honza/vim-snippets'
+
 	if index(g:vim_config_variant, 'coc') >= 0
 		" Use release branch (recommend)
 		Plug 'neoclide/coc.nvim', {'branch': 'release'}
@@ -187,11 +193,6 @@ call plug#begin(expand('~/.vim/plugged'))
 	if index(g:vim_config_variant, 'ide') >= 0
 		"*****************************************************************************
 		"*****************************************************************************
-		"" Snippets
-		Plug 'SirVer/ultisnips'
-		"snipMate & UltiSnip Snippets
-		Plug 'honza/vim-snippets'
-
 		Plug 'will133/vim-dirdiff', { 'commit': '84bc8999fde4b3c2d8b228b560278ab30c7ea4c9' }
 
 		"Plug 'chrisbra/csv.vim'
